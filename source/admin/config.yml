@@ -1,0 +1,19 @@
+backend:
+  name: github
+  repo: Joey0217/tao1201-blog
+  branch: main
+
+media_folder: source/img
+public_folder: /img
+
+collections:
+  - name: posts
+    label: 文章
+    folder: source/_posts
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{title}}"
+    fields:
+      - { label: 标题, name: title, widget: string }
+      - { label: 发布日期, name: date, widget: datetime }
+      - { label: 分类, name: categories, widget: string, default: 未分类 }
+      - { label: 正文, name: body, widget: markdown }
