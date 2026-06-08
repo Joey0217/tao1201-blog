@@ -1,0 +1,78 @@
+avatar: /images/head/head.jpg
+background:
+  path: /images/background/xiaomai.jpg
+  width: 1280
+  height: 726
+
+favicon:
+  href: /images/head/head.jpg
+  type: image/jpg
+
+function:
+  globalToc: true
+  wordCount: false
+  copyCode: true
+
+imageCDN:
+  enable: false
+  origin: /../../images/
+  to: https://cdn.jsdelivr.net/gh/nexmoe/nexmoe.github.io@latest/images/
+
+customStyles:
+  - custom.css
+
+iconlib: //at.alicdn.com/t/font_2421060_8z08qcz5sq3.css
+
+menu:
+
+widgets:
+  - name: switch_theme
+    enable: true
+  - name: search
+    enable: true
+    options:
+      search:
+        type: local
+        url: https://cn.bing.com/search?q=site:tao1201.com
+        id: <swiftype-id>
+  - name: social
+    enable: false
+  - name: category
+    enable: true
+  - name: tagcloud
+    enable: true
+    options:
+      maxTagcloud: 17
+  - name: hitokoto
+    enable: false
+  - name: archive
+    enable: true
+    options:
+      widgetAchive:
+        archive_type: 'year'
+        show_count: true
+  - name: recent_posts
+    enable: true
+  - name: link
+    enable: false
+
+pendants:
+  - name: clock
+    enable: true
+  - name: qweather
+    enable: true
+
+chatbot:
+  enable: false
+
+slotHead: |
+
+slotFooter: |
+
+slotSidebar: |
+
+slotComment: |
+
+slotCopyright: |
+
+slotArticleEnd: |
