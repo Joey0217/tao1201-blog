@@ -29,7 +29,7 @@ widgets:
   - name: switch_theme
     enable: true
   - name: search
-    enable: true
+    enable: false
     options:
       search:
         type: local
