@@ -29,6 +29,6 @@
     "hexo-theme-landscape": "^1.0.0",
     "inferno": "^9.1.0",
     "inferno-create-element": "^9.1.0",
-    "semver": "^7.8.2"
+    "semver": "^7.8.3"
   }
 }
